@@ -13,7 +13,7 @@ int main()
 	double startnumber, avgdailypop;
 	int days, day;
 
-	cout << "What's the starting number of organims? ";
+	cout << "What's the starting number of organisms? ";
 	cin >> startnumber;
 	if (startnumber < 2) 
 	{
